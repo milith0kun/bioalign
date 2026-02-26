@@ -1,0 +1,7 @@
+{
+  "sequence_a": "HEAGAWGHEE",
+  "sequence_b": "PAWHEAE",
+  "matrix": "BLOSUM62",
+  "gap_open": -8,
+  "gap_extend": -1
+}
